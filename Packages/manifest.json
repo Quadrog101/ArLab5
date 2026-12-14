@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "com.unity.inputsystem": "1.19.0",
+    "com.unity.xr.arfoundation": "6.4.3",
+    "com.unity.xr.arcore": "6.4.3",
+    "com.unity.modules.physics": "1.0.0"
+  }
+}

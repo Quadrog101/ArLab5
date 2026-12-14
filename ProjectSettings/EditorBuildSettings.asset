@@ -1,0 +1,14 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/LocationTracking.unity
+    guid: 634f22beb7af3d34d839bd11d147c16f
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 7d55680cd43eb2046ab9fc7c40b471ef, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: e89b074ca79ed4940bd9e47e4f6ef8b2, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: fa15222cd1873c04a8ec7c6197326f5e, type: 2}
